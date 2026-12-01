@@ -1,3 +1,5 @@
+console.log("tester tester tester");
+
 (function () {
 
     // ========================================
