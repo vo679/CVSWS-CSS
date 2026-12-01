@@ -1,3 +1,0 @@
-tr#internalComment:has(td.lText:not(:empty)) td {
-    background-color: blue !important;
-}
