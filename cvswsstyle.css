@@ -1,3 +1,12 @@
+/*Highlight Repair Facility Internal Comment*/
 tr#internalComment:has(td.lText:not(:empty)) td {
     background-color: yellow;
+}
+
+/*Styling for 3/300k (JS activated)*/
+input.warranty-exceeded {
+    background-color: #ffcccc; 
+    color: #990000;
+    font-weight: bold;
+    outline: 1px solid #cc0000;
 }
