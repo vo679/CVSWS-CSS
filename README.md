@@ -28,6 +28,9 @@ Click the large "+" button underneath, which will create a new entry in the sect
 In the STYLE LINK / CODE Section, paste: 
 `https://cdn.jsdelivr.net/gh/vo679/CVSWS-CSS@main/cvswsstyle.css`
 
+In the SCRIPT LINK / CODE Section, paste: 
+`https://cdn.jsdelivr.net/gh/vo679/CVSWS-CSS@main/cvswsstyle.js`
+
 
 Repeat these steps to create entries #2 and #3 for:  
 `http://node2-ontrac.meritor.com/`
