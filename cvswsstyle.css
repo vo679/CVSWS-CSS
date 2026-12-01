@@ -2,6 +2,11 @@
 tr#internalComment:has(td.lText:not(:empty)) td {
     background-color: yellow;
 }
+/*Highlight VIN Registration Internal Comment*/
+td.rText[width="179"] + 
+td.lText[width="33%"]:not(:empty) {
+    font-weight:bold;
+}
 
 /*Styling for 3/300k (JS activated)*/
 input.warranty-exceeded {
