@@ -2,6 +2,7 @@
 tr#internalComment:has(td.lText:not(:empty)) td {
     background-color: yellow;
 }
+
 /*Highlight VIN Registration Internal Comment*/
 td.rText[width="179"] + 
 td.lText[width="33%"]:not(:empty) {
@@ -14,4 +15,10 @@ input.warranty-exceeded {
     color: #990000;
     font-weight: bold;
     outline: 1px solid #cc0000;
+}
+
+/*Styling for UNKNOWN Owner Name (JS)*/
+.unknown-owner {
+    background-color: yellow:
+    font-weight: bold;
 }
