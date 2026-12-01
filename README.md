@@ -44,3 +44,13 @@ You're done. Your browser will automatically apply any style changes as necessar
 
 Feel free to put in a pull request if you want something added (or an issue request if something is broken) and I'll do my best; keeping in mind that any changes will affect EVERYONE with the extension installed. 
 If you want something specifically just for your own tastes, you can add your custom CSS rules in the section at the bottom of your item Custom Style Script item where it says "Add CSS Code".
+
+
+&nbsp;
+
+
+&nbsp;
+List of Changes Made: 
+
+- Highlights Repair Facility Internal Notes
+- 
