@@ -25,22 +25,37 @@ Click the large "+" button underneath, which will create a new entry in the sect
 <img width="465" height="325" alt="image" src="https://github.com/user-attachments/assets/5662e6d9-e135-4afc-811b-4a18abc342e6" />
 
 
-In the STYLE LINK / CODE Section, paste: 
-`https://cdn.jsdelivr.net/gh/vo679/CVSWS-CSS@main/cvswsstyle.css`
+
+&nbsp;
+
+This will create Entry #1.
+
+
+
+&nbsp;
 
 In the SCRIPT LINK / CODE Section, paste: 
 `https://cdn.jsdelivr.net/gh/vo679/CVSWS-CSS@main/cvswsstyle.js`
 
 
+In the STYLE LINK / CODE Section, paste: 
+`https://cdn.jsdelivr.net/gh/vo679/CVSWS-CSS@main/cvswsstyle.css`
+
+
 Repeat these steps to create entries #2 and #3 for:  
 `http://node2-ontrac.meritor.com/`
+
 and
+
 `http://ontrac.meritor.com/`
 
 <img width="455" height="262" alt="image" src="https://github.com/user-attachments/assets/1f0aeed1-7387-48ee-809d-5231b53843c3" />
 
 
-You're done. Your browser will automatically apply any style changes as necessary, and will update as new ones are added.
+
+&nbsp;
+
+You're done. There is no Save Button, everything saves automatically and your browser will automatically apply any style changes as necessary, and will update as new ones are added.
 
 
 &nbsp;
