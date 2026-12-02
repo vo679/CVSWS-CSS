@@ -1,5 +1,3 @@
-console.log("tester tester tester");
-
 (function () {
 
     // ========================================
@@ -82,6 +80,10 @@ console.log("tester tester tester");
             'input[name="failureDate"]'
         );
 
+        const filingType = document.querySelector(
+            'select[name="filingClaimTo"]'
+        );
+
         if (!service || !failure) return;
 
         const start = parseDate(service.value);
@@ -121,7 +123,13 @@ console.log("tester tester tester");
             );
         }
 
-    }, 'input[name="failureDate"], input[name="inServiceDate"]');
+        // Highlight filing type.
+        filingType.classList.toggle(
+            "warranty-exceeded", ageExceeded
+        );
+
+
+    }, 'input[name="failureDate"], input[name="inServiceDate"], select[name="filingClaimTo"]');
 
 
     // ========================================
@@ -157,11 +165,19 @@ console.log("tester tester tester");
             Number.isFinite(miles) &&
             miles > WARRANTY_MILES;
 
+       // Highlight Mileage
         odometer.classList.toggle(
             "warranty-exceeded", mileageExceeded
         );
 
-    }, 'input[name="odometer"], select[name="odoUnit"]');
+        // Highlight filing type.
+        filingType.classList.toggle(
+            "warranty-exceeded", ageExceeded
+        );
+
+
+
+    }, 'input[name="odometer"], select[name="odoUnit"], select[name="filingClaimTo"]');
 
 
     // ========================================
@@ -178,7 +194,7 @@ registerCheck(function checkOwner() {
     if (ownerInput) {
         ownerInput.classList.toggle(
             "unknown-owner",
-            ownerInput.value.trim().toUpperCase() === "UNKNOWN"
+            ownerInput.value.trim().toUpperCase().startsWith("UNKNOWN")
         );
     }
 
@@ -192,7 +208,7 @@ registerCheck(function checkOwner() {
             if (owner && owner.matches("td.lText")) {
                 owner.classList.toggle(
                     "unknown-owner",
-                    owner.textContent.trim().toUpperCase() === "UNKNOWN"
+                    owner.textContent.trim().toUpperCase().startsWith("UNKNOWN")
                 );
             }
         }
