@@ -10,7 +10,7 @@ td.lText[width="33%"]:not(:empty) {
 }
 
 /*Styling for 3/300k (JS activated)*/
-input.warranty-exceeded {
+.warranty-exceeded {
     background-color: #ffcccc; 
     color: #990000;
     font-weight: bold;
@@ -19,6 +19,6 @@ input.warranty-exceeded {
 
 /*Styling for UNKNOWN Owner Name (JS)*/
 .unknown-owner {
-    outline: 5px solid magenta;
+    outline: 3px solid magenta;
     font-weight: bold;
 }
