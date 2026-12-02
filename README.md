@@ -71,4 +71,5 @@ If you want something specifically just for your own tastes, you can add your cu
 List of Changes Made: 
 
 - Highlights Repair Facility Internal Notes
-- Highlights if Time/Mileage Exceeds 3/300k to prompt double checking if OEM should be selected or not.
+- Highlights if Time/Mileage Exceeds 3/300k to prompt double checking if OEM should be selected or not (and doubles as an easy Seal warranty check)
+- Highlights the Owner Name in Case + VIN Registration if it is UNKNOWN, to prompt correcting it.
