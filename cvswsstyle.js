@@ -125,7 +125,7 @@
 
         // Highlight filing type.
         filingType.classList.toggle(
-            "warranty-exceeded", ageExceeded
+            "warranty-exceeded", ageExceeded && filingType.value === "OEM"
         );
 
 
@@ -172,7 +172,7 @@
 
         // Highlight filing type.
         filingType.classList.toggle(
-            "warranty-exceeded", ageExceeded
+            "warranty-exceeded", ageExceeded && filingType.value === "OEM"
         );
 
 
